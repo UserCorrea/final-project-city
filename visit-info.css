@@ -160,8 +160,9 @@ body {
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
-  padding: 224px 0 130px 0px;
+  padding: 100px 100px;
   max-width: 1440px;
+   margin: 0 auto;
 }
 
 .map-section .section-heading {
@@ -173,6 +174,11 @@ body {
   display: block;
   width: 917px;
   height: 633px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 100px 100px;
+  max-width: 1000;
 }
 
 /* ---------- Footer ---------- */
