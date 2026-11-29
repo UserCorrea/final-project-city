@@ -59,6 +59,14 @@ color: var(--white);
 
 }
 
+.top-boxes {
+  background-image: url(Image/box-side.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat:no-repeat;
+  max-width: 1440px;
+
+}
 
 /* Navigator*/
 

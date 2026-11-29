@@ -183,3 +183,10 @@ body {
     var(--navy) 335px
   );
 }
+
+.border-footer {
+  width: 1100px;
+  margin: 0px auto 0;
+  padding: 0px 0 120px;
+  border-top: 4px solid var(--indigo);
+}

@@ -12,6 +12,15 @@
 
 
 /* ---------- Page (designed at 1200px wide) ---------- */
+.top-boxes {
+  background-image: url(Image/slanted-background.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat:no-repeat;
+  max-width: 1440px;
+
+}
+
 body {
   
   margin: 0 auto;
@@ -185,17 +194,14 @@ text-align: left;
 
 }
 
+.listed-items {
+
+text-decoration: none;
+
+}
+
 /* ---------- Map ---------- */
 /* Export the diagonal stripes behind the map as images/stripes-bottom.png (1200 x 1130) */
-.map-section {
-  background-image: url(Image/bottemstrip.png);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-   height: 500px;
-  max-width: 1500px;
-  margin: 0 auto;
-}
 
 
 .section-heading {
@@ -220,5 +226,5 @@ text-align: left;
   width: 1100px;
   margin: 0px auto 0;
   padding: 0px 0 120px;
-  border-top: 4px solid #2e2f81;
+  border-top: 4px solid var(--indigo);
 }
