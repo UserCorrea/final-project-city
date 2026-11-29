@@ -32,13 +32,12 @@ body {
   background-color: var(--page-background);
   color: var(--white);
   font-family: "Jeju Gothic", sans-serif;
-  max-width: 1200px;
 
 }
 
 /* A box that keeps content 1190px wide and centered on the page */
 .page-width {
-  width: 1200px;
+  width: 1000px;
   margin: 0 auto;
 }
 
@@ -46,17 +45,18 @@ body {
 .hero {
   display: flex;
   align-items: flex-end;
-  height: 500px;
+  height: 450px;
   padding-bottom: 86px;
   box-sizing: border-box;
   /* The first part is the brown tint from Figma, the second part is the photo */
   background-image: linear-gradient(rgba(48, 23, 0, 0.25), rgba(48, 23, 0, 0.25)), url("Image/city_site20.jpg");
   background-size: cover;
   background-position: center;
+  margin: 0 auto;
 }
 
 .hero-title {
-  margin: 0;
+  margin: 0 30px;
   font-family: "Acier BAT Text Gris", sans-serif;
   font-size: 128px;
   font-weight: 400;
@@ -120,14 +120,16 @@ body {
 
 .intro-content {
   display: flex;
-  height: 471px;
+  height: 300px;
+  max-width: 800px;
+  align-content: center;
 }
 
 
 
 .welcome-title {
   width: 500px;
-  margin: 0 0 50px 10px;
+  margin: 0 0px 0px 60px;
   font-family: EB Garamond, serif;
   font-size: 40px;
   font-weight:bold;
@@ -135,7 +137,7 @@ body {
 }
 
 .body-text {
-  margin: 0;
+  margin: 50px auto;
   font-size: 24px;
   letter-spacing: 0.72px;
 }
@@ -144,9 +146,7 @@ body {
 
 
 /* ---------- GALLERY SECTION ---------- */
-.gallery-section {
-  margin-top: 118px;
-}
+
 
 .gallery-content {
   display: flex;
@@ -159,16 +159,16 @@ body {
 }
 
 .gallery-paragraph {
-  width: 427px;
-  margin-top: 162px;
-  margin-left: 284px;
+  width: 480px;
+  margin-top: 40px;
+  margin-left: 80px;
 }
 
 /* ---------- FOOTER ---------- */
 
 .footer {
   height: 634px;
-  margin-top: 270px;
+  margin-top: -300px;
   padding-top: 171px;
   box-sizing: border-box;
   background-image: linear-gradient(
