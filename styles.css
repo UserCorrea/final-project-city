@@ -1,6 +1,16 @@
+html{
+  --white: #ffffff;
+  --light-blue:rgb(159, 183, 209);  
+  --purple-light: #2e2f81;
+  --purple-dark: #1b1c62;
+  --navy: #001b44;
+  --page-background: #010532;
+  --hover-background: rgba(245, 135, 31, 0.22);
+  --hover-text: #ffae00;
+
+}
+
 /* ---------- FONTS ---------- */
-/* Acier BAT is not on Google Fonts. Put your font files in a "fonts" folder
-   and make sure the file names below match your files. */
 @font-face {
   font-family: "Acier BAT Text Solid";
   src: url("fonts/AcierBAT-TextSolid.otf");
@@ -18,16 +28,6 @@
 
 /* ---------- BODY AND COLORS ---------- */
 body {
-  /* Colors from the Figma file. Change them here and they change everywhere. */
-  --white: #ffffff;
-  --navy: #001b44;
-  --light-blue:rgb(159, 183, 209);
-  --purple-dark: #1b1c62;
-  --purple-light: #2e2f81;
-  --page-background: #010532;
-  --hover-background: rgba(245, 135, 31, 0.22);
-  --hover-text: #ffae00;
-
   margin: 0 auto;
   background-color: var(--page-background);
   color: var(--white);
@@ -35,11 +35,11 @@ body {
 
 }
 
-/* A box that keeps content 1190px wide and centered on the page */
-.page-width {
+.wrapper {
   width: 1000px;
   margin: 0 auto;
 }
+
 
 /* ---------- HERO ---------- */
 .hero {
@@ -64,7 +64,6 @@ body {
 }
 
 /* ---------- NAVIGATION ---------- */
-
 .nav-width {
   width: 1150px;
   margin: 0 auto;
@@ -83,7 +82,8 @@ body {
 }
 
 .nav-item {
-  flex: 1; }
+  flex: 1; 
+}
 
 .nav-link {
   display: flex;
@@ -98,15 +98,12 @@ body {
  
 }
 
-/* Hover state from the Figma "Variant2" */
 .nav-link:hover {
   background-color: var(--hover-background);
   color: var(--hover-text);
 }
 
-/* The navy bar under the hero */
 .top-nav {
-  
   display: flex;
   align-items: center;
   height: 163px;
@@ -114,10 +111,6 @@ body {
 }
 
 /* ---------- INTRO SECTION ---------- */
-/* The purple stripes are drawn with a gradient.
-   Read it top to bottom: purple stripe, gap, lighter purple stripe, gap. */
-
-
 .intro-content {
   display: flex;
   height: 300px;
@@ -125,11 +118,9 @@ body {
   align-content: center;
 }
 
-
-
 .welcome-title {
-  width: 500px;
   margin: 0 0px 0px 60px;
+  width: 500px;
   font-family: EB Garamond, serif;
   font-size: 40px;
   font-weight:bold;
@@ -142,12 +133,7 @@ body {
   letter-spacing: 0.72px;
 }
 
-
-
-
 /* ---------- GALLERY SECTION ---------- */
-
-
 .gallery-content {
   display: flex;
 }
@@ -165,7 +151,6 @@ body {
 }
 
 /* ---------- FOOTER ---------- */
-
 .footer {
   height: 634px;
   margin-top: -300px;

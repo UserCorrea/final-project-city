@@ -1,13 +1,25 @@
 html {
   --white: #ffffff;
-  --light-blue:rgb(159, 183, 209);
-  --navy: #001b44;
-  --purple-dark: #1b1c62;
+  --light-blue:rgb(159, 183, 209);  
   --purple-light: #2e2f81;
+  --purple-dark: #1b1c62;
+  --navy: #001b44;
   --page-background: #010532;
   --hover-background: rgba(245, 135, 31, 0.22);
   --hover-text: #ffae00;
 }
+
+@font-face {
+  font-family: "Acier BAT Text Gris";
+  src: url("fonts/AcierBAT-TextGris.otf");
+}
+
+@font-face {
+  font-family:"Garamond" ;
+  src: url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+}
+
+
 
 .wrapper{
     width: 1000px;
@@ -35,15 +47,6 @@ color: var(--white);
   font-style: normal;
 }
 
-@font-face {
-  font-family: "Acier BAT Text Gris";
-  src: url("fonts/AcierBAT-TextGris.otf");
-}
-
-@font-face {
-  font-family:"Garamond" ;
-  src: url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
-}
 
 
 /*Header*/
@@ -73,7 +76,6 @@ color: var(--white);
 .nav-width {
   width: 1150px;
   margin: 0 auto;
-
 }
 
 .nav-list {
@@ -103,19 +105,15 @@ color: var(--white);
  
 }
 
-/* Hover state from the Figma "Variant2" */
 .nav-link:hover {
   background-color: var(--hover-background);
   color: var(--hover-text);
 }
 
-/* The navy bar under the hero */
 .top-nav {
-  
   display: flex;
   align-items: center;
   height: 163px;
-  
 }
 
 /*main content*/
@@ -166,7 +164,6 @@ text-align: left;
 }
 
 .second-bt {
-
   margin: 0 auto;
   width: 480px;
   margin-top: 40px;
@@ -178,6 +175,5 @@ text-align: left;
   margin: 150px auto 0;
   padding: 40px 0 120px;
   border-top: 4px solid #2e2f81;
-  
 }
 
